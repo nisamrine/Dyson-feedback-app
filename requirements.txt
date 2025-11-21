@@ -1,0 +1,9 @@
+duckdb
+pandas
+plotly
+streamlit
+textblob
+pydantic
+pydantic-settings
+requests
+beautifulsoup4
